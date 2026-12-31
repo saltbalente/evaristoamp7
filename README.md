@@ -60,7 +60,7 @@ Verifica el rendimiento en:
 
 ## 📞 Contacto
 
-WhatsApp: +1 (413) 391-2149 - https://wa.me/+14133912149?text=NECESITO%20AYUDA
+WhatsApp: +1 (786) 480-5532 - https://wa.me/+17864805532?text=NECESITO%20AYUDA
 
 ## 📝 Optimizaciones
 
